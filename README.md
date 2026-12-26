@@ -8,8 +8,8 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 <br />
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest">
-  <img src="https://img.shields.io/badge/Download_for_Windows-x64_Installer-487ad4?style=for-the-badge&logo=windows&logoColor=white" alt="Download LUJ Cloud Manager for Windows x64" height="44" />
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.1/LUJ.Cloud.Manager_0.1.1_x64-setup.exe">
+  <img src="https://img.shields.io/badge/Download_for_Windows-v0.1.1_(x64)-487ad4?style=for-the-badge&logo=windows&logoColor=white" alt="Download LUJ Cloud Manager for Windows x64" height="44" />
 </a>
 &nbsp;
 <a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest">
@@ -18,7 +18,7 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 <br />
 
-<sub><b>Tip:</b> On the Release page, download only <code>LUJ.Cloud.Manager_…_x64-setup.exe</code> under <b>Assets</b> — ignore <code>latest.json</code> and <code>Source code</code>.</sub>
+<sub>Direct one-click installer download for Windows 10 / 11 (64-bit) · No Admin required.</sub>
 
 <br /><br />
 
@@ -69,7 +69,7 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 ## Quick Setup
 
-1. Open **[Latest Release](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest)** and download **`LUJ.Cloud.Manager_…_x64-setup.exe`** (Windows 10 / 11 64-bit, no Admin required).
+1. **[Download LUJ Cloud Manager v0.1.1 (Windows x64)](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.1/LUJ.Cloud.Manager_0.1.1_x64-setup.exe)** — starts immediately, no Admin required.
 2. Run the installer. *(If Windows SmartScreen warns on a new independent build, click **More info → Run anyway**).*
 3. Inside LUJ, open **Settings → Add to Browser** to connect Chrome, Edge, or Brave in three steps.
 
