@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/favicon.png" alt="LUJ Cloud Manager" width="80" height="80" />
+<img src="assets/favicon.png" alt="LUJ Cloud Manager" width="78" height="78" />
 
 # LUJ Cloud Manager
 
@@ -18,11 +18,11 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 <br />
 
-<sub><b>Quick tip:</b> On the Release page, download only the <code>LUJ.Cloud.Manager_…_x64-setup.exe</code> file under <b>Assets</b> — ignore <code>latest.json</code> and <code>Source code</code>.</sub>
+<sub><b>Tip:</b> On the Release page, download only <code>LUJ.Cloud.Manager_…_x64-setup.exe</code> under <b>Assets</b> — ignore <code>latest.json</code> and <code>Source code</code>.</sub>
 
 <br /><br />
 
-<img src="assets/overview-en.png" alt="LUJ Cloud Manager — Main Queue & Cartoon Cloud" width="800" />
+<img src="assets/overview-en.png" alt="LUJ Cloud Manager — Active Downloads & Unified Cloud" width="800" />
 
 </div>
 
@@ -30,28 +30,28 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 ## Core Capabilities
 
-- **Videos & Audio (`yt-dlp` + `ffmpeg`):** Instant link detection on paste (single or multi-link batches), automatic highest quality with live file-size preview, `MP4` / `MKV` video, `M4A` / `MP3` / `OPUS` audio, subtitle tracks, duplicate detection, and automatic resume.
-- **Full-Resolution Images:** Resolves highest-resolution originals (local offline `Image Max URL`, Google Images, Reddit, etc.), preserves native format and dimensions, and captures login-gated or `blob:` images via the browser.
-- **Accelerated Direct Downloads:** Up to 8 parallel `HTTP Range` connections (`≥ 4 MB`) with `ETag` / `Last-Modified` verification, clear resume support indicators, and automatic file categorization.
-- **Built-in Browser Extension (Chrome / Edge / Brave):** Rigid floating cloud over videos and images across sites, `HLS` / `DASH` / `MP4` stream detection (including `iframe`), silent background queueing with live counter sync, automatic browser download capture, and automatic extension self-updates.
-- **Smart Organization & History:** Live disk-space Save Folders panel, global and per-file speed limits, configurable concurrency (default `4`, up to unlimited), 10,000-item searchable history with drag-out file tracking, proxy / `cookies.txt` support, and cryptographically signed automatic updates with crash-safe rollback.
+- **Videos & Audio (`yt-dlp` + `ffmpeg`):** Auto-detects links on paste (single or batch), selects highest quality automatically with live size preview, `MP4` / `MKV` video, `M4A` / `MP3` / `OPUS` audio, subtitles, duplicate detection, and automatic resume.
+- **Full-Resolution Images:** Resolves highest-resolution originals (offline `Image Max URL`, Google Images, Reddit, etc.), preserves native format and dimensions, and captures login-gated or `blob:` images via the browser.
+- **Accelerated Direct Downloads:** Up to 8 parallel `HTTP Range` connections (`≥ 4 MB`) with `ETag` / `Last-Modified` verification, clear resume indicators, and automatic file categorization.
+- **Built-in Browser Extension (Chrome / Edge / Brave):** Rigid floating cloud over videos and images across sites, `HLS` / `DASH` / `MP4` stream detection (including `iframe`), silent background queueing with live counter sync, automatic browser download capture, and automatic self-updates.
+- **Smart Folders, History & Speed Control:** Auto-organized save folders with live disk-space bars and warnings, global and per-file speed limits, configurable concurrency (`1–8` or unlimited), 10,000-item searchable history with drag-out file tracking, proxy / `cookies.txt` support, and cryptographically signed automatic updates with crash-safe rollback.
 
 ---
 
-## Design & Interface Highlights
+## Design & Interface
 
-- **Dark, Calm & Clutter-Free:** Deep `#16181d` canvas with thin hairlines, generous breathing room, no ads, no nested boxes, and zero browser clutter.
-- **One Unified Cartoon Cloud:** A single expressive cloud tracks the combined byte-weighted progress of all active downloads along its outline, glows green when online, marks failed segments in coral, and pauses or resumes everything with one click.
-- **The Living Line:** Thin gliding controls replace bulky menus for choosing video/audio quality, filtering the list, tuning speed limits, and adjusting simultaneous downloads.
-- **21 Custom File Shapes & Smooth 8-Item Strip:** Every file stands as the clean outline of its own type (`MP4`, `M4A`, `JPG`, `ZIP`, etc.) with edge progress, hover previews, and a proportional 8-item horizontal strip sliding smoothly in front of the cloud.
-- **Native Arabic (RTL) & English (LTR):** Typeset in **IBM Plex Sans Arabic** with full mirrored layouts, matching dark no-Admin installer, and automatic language sync with the browser extension.
+- **Calm Dark Canvas:** Deep `#16181d` dark UI with thin hairlines, generous spacing, no ads, no nested boxes, and zero browser clutter.
+- **One Unified Cartoon Cloud:** A single expressive cloud shows the byte-weighted progress of all active downloads along its outline, glows green when online, marks errors in coral, and pauses/resumes everything with one click.
+- **The Living Line:** Thin interactive glide controls for choosing video/audio quality, filtering downloads, tuning speed limits, and adjusting simultaneous downloads.
+- **21 File Shapes & 8-Item Smooth Strip:** Every file stands as the clean outline of its own type (`MP4`, `M4A`, `JPG`, `ZIP`, etc.) with edge progress, hover previews, drag-to-folder placement, and a proportional 8-item horizontal strip in front of the cloud.
+- **Native English (LTR) & Arabic (RTL):** Typeset in **IBM Plex Sans Arabic** with full mirrored layouts, matching dark no-Admin installer, and automatic language sync with the browser extension.
 
 <br />
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/video-en.png" alt="Quality selector on the Living Line" />
+      <img src="assets/video-en.png" alt="Video quality selector on the Living Line" />
       <br /><sub><b>Quality & Living Line</b></sub>
     </td>
     <td align="center" width="33%">
@@ -67,11 +67,11 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 ---
 
-## Installation
+## Quick Setup
 
-1. Open the **[Latest Release](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest)** and download **`LUJ.Cloud.Manager_…_x64-setup.exe`** (Windows 10 / 11 64-bit, no Admin privileges required).
-2. Run the setup. *(If Windows SmartScreen warns on a new independent build, click **More info → Run anyway**).*
-3. Inside LUJ, open **Settings → Add to Browser** to connect Chrome, Edge, or Brave in three quick steps.
+1. Open **[Latest Release](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest)** and download **`LUJ.Cloud.Manager_…_x64-setup.exe`** (Windows 10 / 11 64-bit, no Admin required).
+2. Run the installer. *(If Windows SmartScreen warns on a new independent build, click **More info → Run anyway**).*
+3. Inside LUJ, open **Settings → Add to Browser** to connect Chrome, Edge, or Brave in three steps.
 
 ---
 
