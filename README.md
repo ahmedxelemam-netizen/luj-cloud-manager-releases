@@ -1,3 +1,4 @@
+تم تحديث رابط التحميل ورقم الإصدار من v0.1.1 إلى v0.1.2 في زر التحميل العلوي وقسم Quick Setup، والباقي كما هو جاهز للنسخ:
 <div align="center">
 
 <img src="assets/favicon.png" alt="LUJ Cloud Manager" width="78" height="78" />
@@ -8,8 +9,8 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 <br />
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.1/LUJ.Cloud.Manager_0.1.1_x64-setup.exe">
-  <img src="https://img.shields.io/badge/Download_for_Windows-v0.1.1_(x64)-487ad4?style=for-the-badge&logo=windows&logoColor=white" alt="Download LUJ Cloud Manager for Windows x64" height="44" />
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.2/LUJ.Cloud.Manager_0.1.2_x64-setup.exe">
+  <img src="https://img.shields.io/badge/Download_for_Windows-v0.1.2_(x64)-487ad4?style=for-the-badge&logo=windows&logoColor=white" alt="Download LUJ Cloud Manager for Windows x64" height="44" />
 </a>
 &nbsp;
 <a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest">
@@ -69,7 +70,7 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 
 ## Quick Setup
 
-1. **[Download LUJ Cloud Manager v0.1.1 (Windows x64)](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.1/LUJ.Cloud.Manager_0.1.1_x64-setup.exe)** — starts immediately, no Admin required.
+1. **[Download LUJ Cloud Manager v0.1.2 (Windows x64)](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.2/LUJ.Cloud.Manager_0.1.2_x64-setup.exe)** — starts immediately, no Admin required.
 2. Run the installer. *(If Windows SmartScreen warns on a new independent build, click **More info → Run anyway**).*
 3. Inside LUJ, open **Settings → Add to Browser** to connect Chrome, Edge, or Brave in three steps.
 
@@ -78,3 +79,4 @@ A calm, fast Windows (x64) download manager for videos, audio, full-resolution i
 <div align="center">
 <sub>Includes standalone tools: <a href="https://ffmpeg.org">FFmpeg</a> (GNU GPL v3), <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> (Unlicense), <a href="https://deno.com">Deno</a> (MIT), and <a href="https://github.com/qsniyg/maxurl">Image Max URL</a> (Apache-2.0).</sub>
 </div>
+
