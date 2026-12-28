@@ -7,7 +7,7 @@
 A download manager for Windows that handles videos, audio, pictures, files and torrents<br />
 in one window, with a browser extension, in English and Arabic.
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.3/LUJ.Cloud.Manager_0.1.3_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.3-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.3 for Windows" height="44" /></a>
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.4/LUJ.Cloud.Manager_0.1.4_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.4-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.4 for Windows" height="44" /></a>
 
 <sub>Windows 10 and 11, 64-bit. No admin rights needed. [What's new](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest)</sub>
 
@@ -27,7 +27,8 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 |---|---|
 | **Video** | Every quality the site offers, including 4K and 8K where available, as MP4 or WebM. The size is shown before you start. Works with the sites that [yt-dlp supports](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md). |
 | **Audio** | The sound of a video on its own, as M4A, MP3 or OPUS. |
-| **Sound tracks and subtitles** | Choose the language, where the site provides more than one. |
+| **Playlists** | Paste the link of a playlist, tick the videos you want, and set one quality for all of them, as video or audio. |
+| **Sound tracks and subtitles** | Choose the language, where the site provides more than one. Subtitles are saved as an SRT file, and also placed inside MP4 videos. |
 | **Part of a video or audio** | Set a start and an end, and only that part is downloaded, where the source allows it. **Quick** keeps the original quality and may begin a few seconds early. **Exact** begins at the chosen moment. |
 | **Pictures** | Looks for the largest available copy and saves it unchanged, in its own format. |
 | **Files** | More than 300 file types: programs, archives, documents, disc images, fonts and more. |
@@ -58,7 +59,7 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 - It takes over file downloads. If LUJ cannot fetch a file, the browser keeps its own download.
 - Links, pictures and pages can be sent from the right-click menu.
 - It can be switched off for any site, and the program shows its state in every browser.
-- Works with Chrome, Edge, Brave and Samsung Browser. Support for Opera and Vivaldi is new in this version.
+- Works with Chrome, Edge, Brave and Samsung Browser. Opera and Vivaldi are supported since version 0.1.3.
 
 ## Design
 
@@ -93,14 +94,15 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 
 ## Install
 
-1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.3/LUJ.Cloud.Manager_0.1.3_x64-setup.exe) and open it.
+1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.4/LUJ.Cloud.Manager_0.1.4_x64-setup.exe) and open it.
 2. If Windows SmartScreen shows a warning, choose **More info**, then **Run anyway**. The installer does not have a Windows certificate yet.
 3. In the program, open **Settings**, then **Browser**, and add the extension. A guide with pictures shows each step.
 
 ## Current limits
 
 - Content protected by DRM, such as that of paid streaming services, cannot be downloaded.
-- Playlists and live streams are not supported yet. Videos of a playlist can be added one by one.
+- Live streams are not supported.
+- A playlist shows its first 200 videos. In MP4, videos of a YouTube playlist are saved at up to 1080p; choose WebM for higher qualities.
 - Download only what you have the right to keep.
 
 <sub>Includes [FFmpeg](https://ffmpeg.org) (GPL v3), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Deno](https://deno.com) (MIT) and [Image Max URL](https://github.com/qsniyg/maxurl) (Apache 2.0).</sub>
