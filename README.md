@@ -7,11 +7,9 @@
 Downloads videos, audio, original-size pictures, files and torrents on Windows.<br />
 One calm window, one cloud, in English and Arabic.
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager for Windows" height="44" /></a>
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.3/LUJ.Cloud.Manager_0.1.3_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.3-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.3 for Windows" height="44" /></a>
 
 <sub>Windows 10 and 11, 64-bit. No admin rights needed.</sub>
-
-**Version 0.1.3 is coming soon, and this page already shows it.** The download today is version 0.1.2, so some features below are not in it yet.
 
 <br />
 
@@ -55,7 +53,7 @@ Works with Chrome, Edge, Brave, Opera, Vivaldi and Samsung Browser.
 
 ## Install
 
-1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest) and open it.
+1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.3/LUJ.Cloud.Manager_0.1.3_x64-setup.exe) and open it.
 2. If Windows SmartScreen shows a warning, choose **More info**, then **Run anyway**. The installer is not signed with a Windows certificate yet.
 3. In the program, open **Settings** and add the extension to your browser. A guide with pictures shows each step.
 
