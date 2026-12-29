@@ -8,8 +8,10 @@ A download manager for Windows that handles videos, audio, pictures, files and t
 in one window, with a browser extension, in English and Arabic.
 
 <a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.5 for Windows" height="44" /></a>
+&nbsp;
+<a href="https://ahmedxelemam-netizen.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Cloud Manager website" height="44" /></a>
 
-<sub>Windows 10 and 11, 64-bit. No admin rights needed. [What's new](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest)</sub>
+<sub>Windows 10 and 11, 64-bit · 161.2 MB · No admin rights needed · [Website](https://ahmedxelemam-netizen.github.io/) · [Rate &amp; Feedback](https://ahmedxelemam-netizen.github.io/#feedback) · [What's new](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest) · [GitHub Profile](https://github.com/ahmedxelemam-netizen)</sub>
 
 <br />
 
@@ -31,7 +33,7 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 | **Sound tracks and subtitles** | Choose the language, where the site provides more than one. Subtitles are saved as an SRT file, and also placed inside MP4 videos. |
 | **Part of a video or audio** | Set a start and an end, and only that part is downloaded, where the source allows it. **Quick** keeps the original quality and may begin a few seconds early. **Exact** begins at the chosen moment. |
 | **Pictures** | Looks for the largest available copy and saves it unchanged, in its own format. |
-| **Files** | More than 300 file types: programs, archives, documents, disc images, fonts and more. |
+| **Files** | More than 320 file types: programs, archives, documents, disc images, fonts and more. |
 | **Torrents** | Magnet links and .torrent files. Choose the files you want inside. Sharing stops when the download is complete. |
 
 ## Speed and reliability
@@ -109,5 +111,13 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 - Live streams are not supported.
 - A playlist shows its first 200 videos, and LUJ tells you when there are more.
 - Download only what you have the right to keep.
+
+## Ratings and feedback
+
+LUJ has no analytics or background telemetry, so real feedback comes directly from you.
+
+- **[Rate on the official website](https://ahmedxelemam-netizen.github.io/#feedback)** — pick 1 to 5 stars, choose a topic (Rating, Suggestion, or Bug report), and open a pre-filled note on GitHub.
+- **[Submit directly on GitHub](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new?labels=feedback&title=Rating%3A+%28v0.1.5%29)** or **[browse public feedback](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues?q=is%3Aissue+label%3Afeedback)**.
+- Built and maintained by [ahmedxelemam-netizen](https://github.com/ahmedxelemam-netizen).
 
 <sub>Includes [FFmpeg](https://ffmpeg.org) (GPL v3), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Deno](https://deno.com) (MIT) and [Image Max URL](https://github.com/qsniyg/maxurl) (Apache 2.0).</sub>
