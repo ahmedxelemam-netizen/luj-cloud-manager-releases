@@ -7,7 +7,7 @@
 A download manager for Windows that handles videos, audio, pictures, files and torrents<br />
 in one window, with a browser extension, in English and Arabic.
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.4/LUJ.Cloud.Manager_0.1.4_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.4-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.4 for Windows" height="44" /></a>
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.5 for Windows" height="44" /></a>
 
 <sub>Windows 10 and 11, 64-bit. No admin rights needed. [What's new](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest)</sub>
 
@@ -27,7 +27,7 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 |---|---|
 | **Video** | Every quality the site offers, including 4K and 8K where available, as MP4 or WebM. The size is shown before you start. Works with the sites that [yt-dlp supports](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md). |
 | **Audio** | The sound of a video on its own, as M4A, MP3 or OPUS. |
-| **Playlists** | Paste the link of a playlist, tick the videos you want, and set one quality for all of them, as video or audio. |
+| **Playlists** | Paste the link of a playlist, tick the videos you want, and set one quality for all of them, as video or audio. Open any video in the list to give it a quality, a format, subtitles or a part of its own. |
 | **Sound tracks and subtitles** | Choose the language, where the site provides more than one. Subtitles are saved as an SRT file, and also placed inside MP4 videos. |
 | **Part of a video or audio** | Set a start and an end, and only that part is downloaded, where the source allows it. **Quick** keeps the original quality and may begin a few seconds early. **Exact** begins at the chosen moment. |
 | **Pictures** | Looks for the largest available copy and saves it unchanged, in its own format. |
@@ -64,6 +64,7 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 ## Design
 
 - **One cloud for the total.** Its outline fills as your downloads progress. Click it to pause or resume everything.
+- **A button for cutting.** The scissors beside the download button open the timeline of a video or audio, and you drag its two ends.
 - **A line instead of menus.** Drag a point along it to set the quality, the audio format or the speed limit.
 - **A shape for each kind of file**, 21 in all, with the progress drawn around its edge.
 - **Dark and light**, following Windows or fixed to your choice.
@@ -74,6 +75,10 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
   <tr>
     <td width="50%"><img src="assets/quality.png" alt="Choosing the quality of a video" /><br /><sub><b>Video quality</b></sub></td>
     <td width="50%"><img src="assets/cut.png" alt="Choosing a part of a video" /><br /><sub><b>Downloading a part</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/playlist.png" alt="Choosing videos of a playlist" /><br /><sub><b>Playlist</b></sub></td>
+    <td width="50%"><img src="assets/playlist-video.png" alt="One video of a playlist with its own choices" /><br /><sub><b>One video of a playlist</b></sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="assets/history.png" alt="All downloads by date" /><br /><sub><b>History</b></sub></td>
@@ -94,7 +99,7 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 
 ## Install
 
-1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.4/LUJ.Cloud.Manager_0.1.4_x64-setup.exe) and open it.
+1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe) and open it.
 2. If Windows SmartScreen shows a warning, choose **More info**, then **Run anyway**. The installer does not have a Windows certificate yet.
 3. In the program, open **Settings**, then **Browser**, and add the extension. A guide with pictures shows each step.
 
@@ -102,7 +107,7 @@ Paste a link, or send it from the browser. LUJ recognises what it is, shows the 
 
 - Content protected by DRM, such as that of paid streaming services, cannot be downloaded.
 - Live streams are not supported.
-- A playlist shows its first 200 videos. In MP4, videos of a YouTube playlist are saved at up to 1080p; choose WebM for higher qualities.
+- A playlist shows its first 200 videos, and LUJ tells you when there are more.
 - Download only what you have the right to keep.
 
 <sub>Includes [FFmpeg](https://ffmpeg.org) (GPL v3), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Deno](https://deno.com) (MIT) and [Image Max URL](https://github.com/qsniyg/maxurl) (Apache 2.0).</sub>
