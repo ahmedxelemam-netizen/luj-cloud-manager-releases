@@ -13,9 +13,9 @@ with a browser extension, in English and Arabic.
 
 <a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager v0.1.5 for Windows" height="42" /></a>
 &nbsp;
-<a href="https://ahmedxelemam-netizen.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Cloud Manager website" height="42" /></a>
+<a href="https://luj-cloud-manager.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Cloud Manager website" height="42" /></a>
 &nbsp;
-<a href="https://ahmedxelemam-netizen.github.io/#feedback"><img src="https://img.shields.io/badge/Rate_%26_Feedback-★-242a32?style=for-the-badge&logoColor=white" alt="Rate LUJ Cloud Manager" height="42" /></a>
+<a href="https://luj-cloud-manager.github.io/#feedback"><img src="https://img.shields.io/badge/Rate_%26_Feedback-★-242a32?style=for-the-badge&logoColor=white" alt="Rate LUJ Cloud Manager" height="42" /></a>
 
 <br />
 
@@ -160,10 +160,10 @@ Content protected by DRM (such as paid streaming platforms) and live streams can
 
 Tried `v0.1.5`? Share an honest rating, feature suggestion, or bug report. Every submission goes straight to GitHub — no hidden forms, no tracking, and no invented reviews.
 
-- **[Rate on the official website](https://ahmedxelemam-netizen.github.io/#feedback)** — pick 1 to 5 stars, choose a topic, and open a pre-filled note on GitHub.
+- **[Rate on the official website](https://luj-cloud-manager.github.io/#feedback)** — pick 1 to 5 stars, choose a topic, and open a pre-filled note on GitHub.
 - **[Submit directly on GitHub](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new?labels=feedback&title=%5BRating%5D+LUJ+Cloud+Manager+v0.1.5)** · **[Read public ratings](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues?q=is%3Aissue+label%3Afeedback)**
 
 ---
 
-<sub>Official website: <a href="https://ahmedxelemam-netizen.github.io/">ahmedxelemam-netizen.github.io</a> · Built by <a href="https://github.com/ahmedxelemam-netizen">ahmedxelemam-netizen</a><br />
+<sub>Official website: <a href="https://luj-cloud-manager.github.io/">luj-cloud-manager.github.io</a> · Built by <a href="https://github.com/ahmedxelemam-netizen">ahmedxelemam-netizen</a><br />
 Bundled open-source components: <a href="https://ffmpeg.org">FFmpeg</a> (GPL v3), <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> (Unlicense), <a href="https://deno.com">Deno</a> (MIT), and <a href="https://github.com/qsniyg/maxurl">Image Max URL</a> (Apache 2.0).</sub>
