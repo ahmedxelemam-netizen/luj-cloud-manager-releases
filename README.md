@@ -1,123 +1,169 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="" width="96" height="96" />
+<img src="assets/icon.png" alt="LUJ Cloud Manager" width="84" height="84" />
 
 # LUJ Cloud Manager
 
-A download manager for Windows that handles videos, audio, pictures, files and torrents<br />
-in one window, with a browser extension, in English and Arabic.
+### One calm window for every download.
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager 0.1.5 for Windows" height="44" /></a>
-&nbsp;
-<a href="https://ahmedxelemam-netizen.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Cloud Manager website" height="44" /></a>
-
-<sub>Windows 10 and 11, 64-bit · 161.2 MB · No admin rights needed · [Website](https://ahmedxelemam-netizen.github.io/) · [Rate &amp; Feedback](https://ahmedxelemam-netizen.github.io/#feedback) · [What's new](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest) · [GitHub Profile](https://github.com/ahmedxelemam-netizen)</sub>
+Videos, audio, playlists, pictures, files, and torrents on Windows —<br />
+with a browser extension, in English and Arabic.
 
 <br />
 
-<img src="assets/hero.png" alt="LUJ Cloud Manager in dark and light mode" width="900" />
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager v0.1.5 for Windows" height="42" /></a>
+&nbsp;
+<a href="https://ahmedxelemam-netizen.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Cloud Manager website" height="42" /></a>
+&nbsp;
+<a href="https://ahmedxelemam-netizen.github.io/#feedback"><img src="https://img.shields.io/badge/Rate_%26_Feedback-★-242a32?style=for-the-badge&logoColor=white" alt="Rate LUJ Cloud Manager" height="42" /></a>
+
+<br />
+
+<sub>v0.1.5 · 161.2 MB · Windows 10 &amp; 11 (64-bit) · No admin rights · <a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/latest">What's new</a></sub>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/hero-en-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/hero-en-dark.webp" />
+  <img src="assets/screens/hero-en-dark.webp" alt="LUJ Cloud Manager v0.1.5 downloading video, audio, and archive files in dark and light mode" width="900" />
+</picture>
 
 </div>
 
-## Overview
+<br />
 
-Paste a link, or send it from the browser. LUJ recognises what it is, shows the choices that fit it, and downloads it with the right engine. Everything then appears in one list, with one total.
+| **Zero tracking** | **320+ file types** | **Up to 8 connections** | **6 browsers** |
+|---|---|---|---|
+| No account, ads, or analytics | Direct files, media, and torrents | Parallel chunks with resume check | Chrome, Edge, Brave, Samsung, Opera, Vivaldi |
 
-## What it downloads
+---
 
-| | |
-|---|---|
-| **Video** | Every quality the site offers, including 4K and 8K where available, as MP4 or WebM. The size is shown before you start. Works with the sites that [yt-dlp supports](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md). |
-| **Audio** | The sound of a video on its own, as M4A, MP3 or OPUS. |
-| **Playlists** | Paste the link of a playlist, tick the videos you want, and set one quality for all of them, as video or audio. Open any video in the list to give it a quality, a format, subtitles or a part of its own. |
-| **Sound tracks and subtitles** | Choose the language, where the site provides more than one. Subtitles are saved as an SRT file, and also placed inside MP4 videos. |
-| **Part of a video or audio** | Set a start and an end, and only that part is downloaded, where the source allows it. **Quick** keeps the original quality and may begin a few seconds early. **Exact** begins at the chosen moment. |
-| **Pictures** | Looks for the largest available copy and saves it unchanged, in its own format. |
-| **Files** | More than 320 file types: programs, archives, documents, disc images, fonts and more. |
-| **Torrents** | Magnet links and .torrent files. Choose the files you want inside. Sharing stops when the download is complete. |
+## Capabilities
 
-## Speed and reliability
+Paste a link, or send it from the browser. LUJ recognises what it is, shows the choices that fit it, and downloads it with the right engine. Everything stays in one calm list behind one total cloud.
 
-- **Up to 8 connections** for each file, where the server allows it.
-- **Pause and resume**, also after closing the program or restarting the computer. LUJ shows in advance whether a file supports it.
-- **Automatic retry** when the connection drops. A resumed file is first compared with the one on the server, so two versions are never mixed.
-- **Speed limits** for the whole program or for a single download, changed while it runs.
-- **Queue**: 1, 2, 4, 6 or 8 downloads at once, or no limit.
-- **Schedule** by hour and day, with the option to turn off the computer when everything is finished.
-- **Clear errors**: each problem is listed with its reason and a button to try again.
+### 01 · Video, audio & playlists
 
-## Organisation
+Download any quality a site offers — including 4K and 8K as MP4 or WebM — or extract audio as M4A, MP3, or OPUS. Paste a playlist to select videos and apply one shared quality, or open any single video for its own quality, format, audio track, subtitles (SRT + embedded in MP4), or trimmed clip. Works with the sites that [yt-dlp supports](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
-- **A folder for each type**, seven in all, or a different folder for a single file.
-- **Full history** by date, with search and sorting. It holds up to 10,000 files.
-- **Free space** of each drive, with a warning before a download that does not fit.
-- **Duplicate check**, so the same file is not downloaded twice by mistake.
-- **Drag and drop**: drag a finished file from the list to any folder to move it there.
-- **Many links at once**, grouped by type if you like.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/playlist-en-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/playlist-en-dark.webp" />
+  <img src="assets/screens/playlist-en-dark.webp" alt="Playlist selection with shared quality and per-video customization in LUJ Cloud Manager" width="840" />
+</picture>
 
-## Browser extension
+### 02 · Precision clip trimming
 
-- A small cloud appears on videos and pictures. One click sends them to LUJ.
-- It takes over file downloads. If LUJ cannot fetch a file, the browser keeps its own download.
-- Links, pictures and pages can be sent from the right-click menu.
-- It can be switched off for any site, and the program shows its state in every browser.
-- Works with Chrome, Edge, Brave and Samsung Browser. Opera and Vivaldi are supported since version 0.1.3.
+Click the scissors beside Download to open the video or audio timeline and drag start and end handles to download only the exact segment you need, where the source supports it. Choose **Quick** to keep original quality (may start a few seconds early) or **Exact** to start at the chosen second.
 
-## Design
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/cut-en-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/cut-en-dark.webp" />
+  <img src="assets/screens/cut-en-dark.webp" alt="Trimming a video clip with start and end handles in LUJ Cloud Manager" width="840" />
+</picture>
 
-- **One cloud for the total.** Its outline fills as your downloads progress. Click it to pause or resume everything.
-- **A button for cutting.** The scissors beside the download button open the timeline of a video or audio, and you drag its two ends.
-- **A line instead of menus.** Drag a point along it to set the quality, the audio format or the speed limit.
-- **A shape for each kind of file**, 21 in all, with the progress drawn around its edge.
-- **Dark and light**, following Windows or fixed to your choice.
-- **English and Arabic**, each laid out in its own direction.
-- Works in the background from the system tray, can start with Windows, and tells you when a download is complete.
+### 03 · Original pictures, files & torrents
 
+- **Pictures:** Finds the largest available copy and saves it unchanged in its own format.
+- **Files:** Handles more than 320 file types (installers, archives, documents, disc images, fonts, and more) using up to 8 parallel connections, automatic retry, and server verification before resuming. LUJ shows in advance whether a file supports resume.
+- **Torrents:** Handles magnet links and `.torrent` files in the same window — pick individual files inside, and seeding stops automatically at 100%.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/torrent-en-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/torrent-en-dark.webp" />
+  <img src="assets/screens/torrent-en-dark.webp" alt="Selective torrent file download list inside LUJ Cloud Manager" width="840" />
+</picture>
+
+### 04 · Organisation, folders & schedules
+
+- **7 automatic type folders** plus live free-space bars for each drive, with a clear warning before starting a file that won't fit.
+- **Full history** sorted by date with search and sorting (holds up to 10,000 files), plus duplicate detection and drag-and-drop to move finished files into any folder.
+- **Live control:** Global and per-file speed limits changed while running, queue concurrency (`1, 2, 4, 6, 8`, or unlimited), and scheduled downloads by hour and day with optional shutdown when finished.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/folders-en-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/folders-en-dark.webp" />
+  <img src="assets/screens/folders-en-dark.webp" alt="Seven file type folders and live drive free-space bars in LUJ Cloud Manager" width="840" />
+</picture>
+
+<details>
+<summary><strong>More screens</strong> — video quality, single playlist video, history, and speed &amp; schedule</summary>
+<br />
 <table>
   <tr>
     <td width="50%"><img src="assets/quality.png" alt="Choosing the quality of a video" /><br /><sub><b>Video quality</b></sub></td>
-    <td width="50%"><img src="assets/cut.png" alt="Choosing a part of a video" /><br /><sub><b>Downloading a part</b></sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/playlist.png" alt="Choosing videos of a playlist" /><br /><sub><b>Playlist</b></sub></td>
     <td width="50%"><img src="assets/playlist-video.png" alt="One video of a playlist with its own choices" /><br /><sub><b>One video of a playlist</b></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/history.png" alt="All downloads by date" /><br /><sub><b>History</b></sub></td>
-    <td width="50%"><img src="assets/folders.png" alt="File types, folders and drive space" /><br /><sub><b>Types and folders</b></sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/torrent.png" alt="Choosing files inside a torrent" /><br /><sub><b>Torrent files</b></sub></td>
-    <td width="50%"><img src="assets/settings.png" alt="Speed limit and schedule in the settings" /><br /><sub><b>Speed and schedule</b></sub></td>
+    <td width="50%"><img src="assets/history.png" alt="All downloads by date" /><br /><sub><b>Full history</b></sub></td>
+    <td width="50%"><img src="assets/settings.png" alt="Speed limit and schedule in settings" /><br /><sub><b>Speed limit &amp; schedule</b></sub></td>
   </tr>
 </table>
+</details>
 
-## Privacy and security
+---
 
-- No account, no ads and no usage tracking.
-- When a site asks for a sign-in, LUJ asks you before it uses the one in your browser. It reads the data of that site only, and deletes it when the download ends.
-- Program updates are installed only when you choose to, and only after their digital signature is verified. If an update fails, the previous version is restored.
-- The download tools are kept up to date, and each new copy is checked before it is used.
+## Browser extension & design
 
-## Install
+- **One click from the browser:** A floating cloud appears on videos and pictures, takes over direct file downloads (falling back cleanly to the browser if LUJ cannot fetch a file), and adds right-click send options. Switch it off per site anytime. Works with **Chrome, Edge, Brave, Samsung Browser, Opera, and Vivaldi**.
+- **Built to stay out of the way:** One cloud shows total progress and pauses/resumes everything on click. Twenty-one distinct file shapes draw progress around their edge, sliders replace noisy menus, Dark & Light follow Windows or your choice, and English & Arabic each render in their native direction. Runs quietly in the system tray with completion notices.
 
-1. [Download the installer](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe) and open it.
-2. If Windows SmartScreen shows a warning, choose **More info**, then **Run anyway**. The installer does not have a Windows certificate yet.
-3. In the program, open **Settings**, then **Browser**, and add the extension. A guide with pictures shows each step.
+---
 
-## Current limits
+## Install in 3 steps
 
-- Content protected by DRM, such as that of paid streaming services, cannot be downloaded.
-- Live streams are not supported.
-- A playlist shows its first 200 videos, and LUJ tells you when there are more.
-- Download only what you have the right to keep.
+1. **Run the Windows installer** — [Download LUJ Cloud Manager v0.1.5](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe) (`161.2 MB`). Installs per user with no admin rights. If Windows SmartScreen warns, choose **More info**, then **Run anyway** — the installer does not carry a paid Windows certificate yet.
+2. **Add the browser extension** — Open **Settings → Browser** inside LUJ. An illustrated local guide walks through all six supported browsers and shows live connection status.
+3. **Paste a link or click the cloud** — Send videos, full-size pictures, direct files, or magnet links straight from the page.
 
-## Ratings and feedback
+---
 
-LUJ has no analytics or background telemetry, so real feedback comes directly from you.
+## Privacy & honest limits
 
-- **[Rate on the official website](https://ahmedxelemam-netizen.github.io/#feedback)** — pick 1 to 5 stars, choose a topic (Rating, Suggestion, or Bug report), and open a pre-filled note on GitHub.
-- **[Submit directly on GitHub](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new?labels=feedback&title=Rating%3A+%28v0.1.5%29)** or **[browse public feedback](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues?q=is%3Aissue+label%3Afeedback)**.
-- Built and maintained by [ahmedxelemam-netizen](https://github.com/ahmedxelemam-netizen).
+- **Zero telemetry:** No account, no ads, no usage tracking, and no cookies.
+- **Permission-first sign-in:** When a site asks for login, LUJ asks before reading that site's browser session and deletes it as soon as the download ends.
+- **Signed updates on your click:** Updates install only when you choose, after verifying the Ed25519 digital signature, with automatic rollback if anything fails. Download tools stay updated and verified before use.
+- **Clear limits:** Content protected by DRM (such as paid streaming platforms) and live streams cannot be downloaded. Playlists display up to the first 200 videos and notify you when more exist. Download only content you have the right to keep.
 
-<sub>Includes [FFmpeg](https://ffmpeg.org) (GPL v3), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Deno](https://deno.com) (MIT) and [Image Max URL](https://github.com/qsniyg/maxurl) (Apache 2.0).</sub>
+---
+
+## Common questions
+
+<details>
+<summary><strong>Why does Windows SmartScreen show a warning on the installer?</strong></summary>
+<br />
+The Windows installer does not carry a paid Authenticode certificate yet. Click <strong>More info</strong>, then <strong>Run anyway</strong> to proceed. App updates triggered inside LUJ are digitally signed with Ed25519 and verified automatically before installing.
+</details>
+
+<details>
+<summary><strong>Which browsers work with the floating cloud extension?</strong></summary>
+<br />
+Chrome, Edge, Brave, Samsung Browser, Opera, and Vivaldi. Open <strong>Settings → Browser</strong> inside LUJ for a step-by-step illustrated guide and live connection status per browser. Firefox support is planned separately.
+</details>
+
+<details>
+<summary><strong>Does LUJ keep downloading safely if my connection drops?</strong></summary>
+<br />
+Yes. LUJ retries dropped connections automatically and shows in advance whether a server supports resume. Before resuming a partial file, it verifies the file on the server so two different versions are never mixed.
+</details>
+
+<details>
+<summary><strong>What can LUJ not download?</strong></summary>
+<br />
+Content protected by DRM (such as paid streaming platforms) and live streams cannot be downloaded. Playlists display up to the first 200 videos and tell you if the list is longer. Always download only content you have the right to keep.
+</details>
+
+---
+
+## Rate LUJ Cloud Manager
+
+Tried `v0.1.5`? Share an honest rating, feature suggestion, or bug report. Every submission goes straight to GitHub — no hidden forms, no tracking, and no invented reviews.
+
+- **[Rate on the official website](https://ahmedxelemam-netizen.github.io/#feedback)** — pick 1 to 5 stars, choose a topic, and open a pre-filled note on GitHub.
+- **[Submit directly on GitHub](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new?labels=feedback&title=%5BRating%5D+LUJ+Cloud+Manager+v0.1.5)** · **[Read public ratings](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues?q=is%3Aissue+label%3Afeedback)**
+
+---
+
+<sub>Official website: <a href="https://ahmedxelemam-netizen.github.io/">ahmedxelemam-netizen.github.io</a> · Built by <a href="https://github.com/ahmedxelemam-netizen">ahmedxelemam-netizen</a><br />
+Bundled open-source components: <a href="https://ffmpeg.org">FFmpeg</a> (GPL v3), <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> (Unlicense), <a href="https://deno.com">Deno</a> (MIT), and <a href="https://github.com/qsniyg/maxurl">Image Max URL</a> (Apache 2.0).</sub>
