@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="LUJ Cloud Manager" width="84" height="84" />
+<img src="assets/icon.png" alt="LUJ Download Manager" width="84" height="84" />
 
-# LUJ Cloud Manager
+# LUJ Download Manager
 
 ### One calm window for every download.
 
@@ -11,11 +11,11 @@ with a browser extension, in English and Arabic.
 
 <br />
 
-<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Cloud Manager v0.1.5 for Windows" height="42" /></a>
+<a href="https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.5-1e66d4?style=for-the-badge&logoColor=white" alt="Download LUJ Download Manager v0.1.5 for Windows" height="42" /></a>
 &nbsp;
-<a href="https://luj-cloud-manager.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Cloud Manager website" height="42" /></a>
+<a href="https://luj-cloud-manager.github.io/"><img src="https://img.shields.io/badge/Official_Website-LUJ-242a32?style=for-the-badge&logoColor=white" alt="Visit the official LUJ Download Manager website" height="42" /></a>
 &nbsp;
-<a href="https://luj-cloud-manager.github.io/#feedback"><img src="https://img.shields.io/badge/Rate_%26_Feedback-★-242a32?style=for-the-badge&logoColor=white" alt="Rate LUJ Cloud Manager" height="42" /></a>
+<a href="https://luj-cloud-manager.github.io/#feedback"><img src="https://img.shields.io/badge/Rate_%26_Feedback-★-242a32?style=for-the-badge&logoColor=white" alt="Rate LUJ Download Manager" height="42" /></a>
 
 <br />
 
@@ -26,7 +26,7 @@ with a browser extension, in English and Arabic.
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/screens/hero-en-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/hero-en-dark.webp" />
-  <img src="assets/screens/hero-en-dark.webp" alt="LUJ Cloud Manager v0.1.5 downloading video, audio, and archive files in dark and light mode" width="900" />
+  <img src="assets/screens/hero-en-dark.webp" alt="LUJ Download Manager v0.1.5 downloading video, audio, and archive files in dark and light mode" width="900" />
 </picture>
 
 </div>
@@ -50,7 +50,7 @@ Download any quality a site offers — including 4K and 8K as MP4 or WebM — or
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/screens/playlist-en-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/playlist-en-dark.webp" />
-  <img src="assets/screens/playlist-en-dark.webp" alt="Playlist selection with shared quality and per-video customization in LUJ Cloud Manager" width="840" />
+  <img src="assets/screens/playlist-en-dark.webp" alt="Playlist selection with shared quality and per-video customization in LUJ Download Manager" width="840" />
 </picture>
 
 ### 02 · Precision clip trimming
@@ -60,7 +60,7 @@ Click the scissors beside Download to open the video or audio timeline and drag 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/screens/cut-en-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/cut-en-dark.webp" />
-  <img src="assets/screens/cut-en-dark.webp" alt="Trimming a video clip with start and end handles in LUJ Cloud Manager" width="840" />
+  <img src="assets/screens/cut-en-dark.webp" alt="Trimming a video clip with start and end handles in LUJ Download Manager" width="840" />
 </picture>
 
 ### 03 · Original pictures, files & torrents
@@ -72,7 +72,7 @@ Click the scissors beside Download to open the video or audio timeline and drag 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/screens/torrent-en-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/torrent-en-dark.webp" />
-  <img src="assets/screens/torrent-en-dark.webp" alt="Selective torrent file download list inside LUJ Cloud Manager" width="840" />
+  <img src="assets/screens/torrent-en-dark.webp" alt="Selective torrent file download list inside LUJ Download Manager" width="840" />
 </picture>
 
 ### 04 · Organisation, folders & schedules
@@ -84,7 +84,7 @@ Click the scissors beside Download to open the video or audio timeline and drag 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/screens/folders-en-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/folders-en-dark.webp" />
-  <img src="assets/screens/folders-en-dark.webp" alt="Seven file type folders and live drive free-space bars in LUJ Cloud Manager" width="840" />
+  <img src="assets/screens/folders-en-dark.webp" alt="Seven file type folders and live drive free-space bars in LUJ Download Manager" width="840" />
 </picture>
 
 <details>
@@ -113,7 +113,7 @@ Click the scissors beside Download to open the video or audio timeline and drag 
 
 ## Install in 3 steps
 
-1. **Run the Windows installer** — [Download LUJ Cloud Manager v0.1.5](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe) (`161.2 MB`). Installs per user with no admin rights. If Windows SmartScreen warns, choose **More info**, then **Run anyway** — the installer does not carry a paid Windows certificate yet.
+1. **Run the Windows installer** — [Download LUJ Download Manager v0.1.5](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/releases/download/v0.1.5/LUJ.Cloud.Manager_0.1.5_x64-setup.exe) (`161.2 MB`). Installs per user with no admin rights. If Windows SmartScreen warns, choose **More info**, then **Run anyway** — the installer does not carry a paid Windows certificate yet.
 2. **Add the browser extension** — Open **Settings → Browser** inside LUJ. An illustrated local guide walks through all six supported browsers and shows live connection status.
 3. **Paste a link or click the cloud** — Send videos, full-size pictures, direct files, or magnet links straight from the page.
 
@@ -156,12 +156,12 @@ Content protected by DRM (such as paid streaming platforms) and live streams can
 
 ---
 
-## Rate LUJ Cloud Manager
+## Rate LUJ Download Manager
 
 Tried `v0.1.5`? Share an honest rating, feature suggestion, or bug report. Every submission goes straight to GitHub — no hidden forms, no tracking, and no invented reviews.
 
 - **[Rate on the official website](https://luj-cloud-manager.github.io/#feedback)** — pick 1 to 5 stars, choose a topic, and open a pre-filled note on GitHub.
-- **[Submit directly on GitHub](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new?labels=feedback&title=%5BRating%5D+LUJ+Cloud+Manager+v0.1.5)** · **[Read public ratings](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues?q=is%3Aissue+label%3Afeedback)**
+- **[Submit directly on GitHub](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues/new?labels=feedback&title=%5BRating%5D+LUJ+Download+Manager+v0.1.5)** · **[Read public ratings](https://github.com/ahmedxelemam-netizen/luj-cloud-manager-releases/issues?q=is%3Aissue+label%3Afeedback)**
 
 ---
 
