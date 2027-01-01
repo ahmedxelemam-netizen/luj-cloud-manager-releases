@@ -26,7 +26,7 @@ with a browser extension, in English and Arabic.
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/screens/hero-en-light.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/hero-en-dark.webp" />
-  <img src="assets/screens/hero-en-dark.webp" alt="LUJ Download Manager v0.1.5 downloading video, audio, and archive files in dark and light mode" width="900" />
+  <img src="assets/screens/hero-en-dark.webp" alt="LUJ Download Manager v0.1.6 downloading video, audio, and archive files in dark and light mode" width="900" />
 </picture>
 
 </div>
@@ -35,7 +35,7 @@ with a browser extension, in English and Arabic.
 
 | **Zero tracking** | **320+ file types** | **Up to 8 connections** | **6 browsers** |
 |---|---|---|---|
-| No account, ads, or analytics | Direct files, media, and torrents | Parallel chunks with resume check | Chrome, Edge, Brave, Samsung, Opera, Vivaldi |
+| No account, ads, or analytics | Direct files, media, and torrents | Free ones help slow ones, with resume check | Chrome, Edge, Brave, Samsung, Opera, Vivaldi |
 
 ---
 
@@ -66,7 +66,7 @@ Click the scissors beside Download to open the video or audio timeline and drag 
 ### 03 · Original pictures, files & torrents
 
 - **Pictures:** Finds the largest available copy and saves it unchanged in its own format.
-- **Files:** Handles more than 320 file types (installers, archives, documents, disc images, fonts, and more) using up to 8 parallel connections, automatic retry, and server verification before resuming. LUJ shows in advance whether a file supports resume.
+- **Files:** Handles more than 320 file types (installers, archives, documents, disc images, fonts, and more) using up to 8 parallel connections, where free ones help slow ones, automatic retry, and server verification before resuming. LUJ shows in advance whether a file supports resume.
 - **Torrents:** Handles magnet links and `.torrent` files in the same window — pick individual files inside, and seeding stops automatically at 100%.
 
 <picture>
@@ -146,6 +146,12 @@ Chrome, Edge, Brave, Samsung Browser, Opera, and Vivaldi. Open <strong>Settings 
 <summary><strong>Does LUJ keep downloading safely if my connection drops?</strong></summary>
 <br />
 Yes. LUJ retries dropped connections automatically. If the internet goes out, the download waits and goes on by itself when it returns. LUJ also shows in advance whether a server supports resume. Before resuming a partial file, it verifies the file on the server so two different versions are never mixed.
+</details>
+
+<details>
+<summary><strong>Can I leave LUJ downloading while I am away?</strong></summary>
+<br />
+Yes. While a download runs, LUJ keeps the computer from going to sleep by itself, and the screen can still turn off. If the internet goes out, the download waits and goes on when it returns. While it only waits, the computer may sleep as usual.
 </details>
 
 <details>
